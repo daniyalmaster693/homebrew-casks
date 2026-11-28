@@ -1,8 +1,8 @@
 cask "supercorners" do
-  version "2.0.2"
-  sha256 "2bffc8526a4ec1bcae08bf37b18729d2295cd9bf73f562764673e8703b1baedd"
+  version "2.1.0"
+  sha256 "acfe94caba123eee72bb48eae400e1a86fd5ee34c728c2053f9419fd00843fe9"
 
-  url "https://github.com/daniyalmaster693/SuperCorners/releases/download/2.0.2/SuperCorners.dmg"
+  url "https://github.com/daniyalmaster693/SuperCorners/releases/download/2.1.0/SuperCorners.dmg"
   name "SuperCorners"
   desc "Supercharge your Mac's Corners"
   homepage "https://supercorners.vercel.app/"
