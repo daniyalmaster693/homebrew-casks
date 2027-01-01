@@ -1,8 +1,8 @@
 cask "menuscores" do
-  version "2.3.2"
-  sha256 "61d0e3dea24c363eb907b830e2dc68ae8016a0b03b04611083c67a436aeb1258"
+  version "2.4.0"
+  sha256 "9870ac9b8f5c1aa68f53341cfc0b977e19b2a30757fa6ffcf376c514865bbffc"
 
-  url "https://github.com/daniyalmaster693/MenuScores/releases/download/2.3.2/MenuScores.dmg"
+  url "https://github.com/daniyalmaster693/MenuScores/releases/download/2.4.0/MenuScores.dmg"
   name "MenuScores"
   desc "Live Scores - Right From Your Notch"
   homepage "https://menuscores.vercel.app/"
